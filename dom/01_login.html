@@ -1,0 +1,71 @@
+<form name="studLogin" id="studLogin" method="post" action="/AddDrop/" autocomplete="off">
+			<input type="hidden" name="" value=""> <br>
+			<div class="login-container" style="border-radius: 5px; border-style: solid; border-color: #d9d9d9; margin-bottom: 30px;">
+				<div style="font-size: 20px; color: red; text-align: center;" id="info"></div>
+				<div>
+					<h3>LOGIN</h3>
+
+				</div>
+
+				<div class="reg">
+					<input type="text" name="username" id="username" class="textBox" placeholder="VTOP NICK NAME (Do not use Register Number)">
+				</div>
+
+				<div class="pwd">
+					<input type="password" name="password" id="password" class="textBox" placeholder="VTOP Password">
+				</div>
+				<div class="pwd" align="left">
+					<input type="checkbox" onclick="toggleEye();"> Show Password
+				</div>
+
+
+				<div id="test">
+					<div class="pwd1">
+						<img id="captcha_id" style="margin-top: 12px; cursor: pointer;" name="imgCaptcha" src="data:image/jpeg;base64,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" height="40">
+						<button type="button" id="refreshCaptchaProcess" style="width: 40px; border: none; background-color: inherit; background-repeat: no-repeat;" onclick="doRefreshCaptcha(this);">
+							<img src="assets/img/refresh_img.png" width="25px">
+						</button>
+						<br>
+					</div>
+					<span class="full-center"><input class="input-captcha" type="text" name="captchaString" id="captchaString" placeholder="Enter Captcha" maxlength="6"></span>
+
+					<script>
+						/*<![CDATA[*/
+							$(function() {							    
+							    $('#captchaString').keyup(function() {
+							        $(this).val($(this).val().toUpperCase());
+							    });
+							});
+						/*]]>*/		
+						</script>
+				</div>
+
+				<div class="login-reset-btn">
+					<br>
+					<div id="submitProcess" style="display: block;">
+						<button type="submit" style="font-weight: bold; padding: 10px 50px 10px 50px;" class="btn-success w3-btn w3-btn-green w3-round-large" id="loginButton" onclick="return validateLogin();">Sign
+							In</button>
+					</div>
+
+					<div id="waitingProcess" style="display: none; font-size: 20px">
+						Processing please wait......</div>
+				</div>
+			</div>
+			
+			<div>
+			<div>
+			<span style="font-weight: bold;color: red; font-size: 18px;">Note : </span>
+			</div>
+			<div>
+			<span style="color: red; font-size: 18px;">
+					<b>*</b> Password can be changed using <span style="font-weight: bold;"> <a href="https://vtopcc.vit.ac.in" target="_blank">Forgot Password</a></span> option in VTOP
+					Login Screen.</span>
+					<br><br>
+				<!--  <span style="color: red; font-size: 18px;">
+					<b>*</b> YOU CAN VIEW THE LIST OF ALLOCATED COURSES IN YOUR VITIAN MOBILE APP.</span>-->
+			
+			</div>
+			</div>
+
+				
+		</form>
